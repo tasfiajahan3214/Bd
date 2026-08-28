@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Islami Bank</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f3f7f5;
+    color:#222;
+}
+
+.app{
+    max-width:430px;
+    min-height:100vh;
+    margin:auto;
+    background:#f3f7f5;
+    overflow:hidden;
+}
+
+/* HEADER */
+.header{
+    height:270px;
+    background:#096b43;
+    color:white;
+    padding:25px 27px;
+    position:relative;
+    border-radius:0 0 45% 0;
+}
+
+.top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.menu{
+    font-size:32px;
+}
+
+.logo{
+    background:#dce9df;
+    color:#d52929;
+    padding:14px 18px;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.icons{
+    font-size:25px;
+}
+
+.name{
+    margin-top:65px;
+    font-size:23px;
+    font-weight:bold;
+}
+
+/* DEMO LABEL */
+.demo{
+    position:absolute;
+    top:178px;
+    left:27px;
+    background:#ffdf35;
+    color:#222;
+    padding:5px 9px;
+    border-radius:6px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+/* BALANCE */
+.balance{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    min-width:245px;
+    background:white;
+    color:#111;
+    padding:15px;
+    border-radius:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-size:21px;
+    font-weight:bold;
+}
+
+#balanceText{
+    white-space:nowrap;
+}
+
+#eyeBtn{
+    border:0;
+    background:transparent;
+    font-size:20px;
+    cursor:pointer;
+    padding:3px;
+}
+
+/* MAIN */
+.main{
+    margin:-5px 25px 0;
+    position:relative;
+    z-index:2;
+}
+
+.card{
+    background:white;
+    border-radius:22px;
+    padding:30px 15px;
+    box-shadow:0 2px 6px #bbb;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:27px 8px;
+}
+
+.item{
+    text-align:center;
+    font-size:15px;
+}
+
+.icon{
+    width:68px;
+    height:68px;
+    margin:auto auto 13px;
+    border-radius:50%;
+    background:#e0f6eb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:31px;
+}
+
+.item p{
+    line-height:1.35;
+}
+
+.second{
+    margin-top:27px;
+}
+
+/* BOTTOM */
+.bottom{
+    margin-top:30px;
+    background:#096b43;
+    height:100px;
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    align-items:center;
+    text-align:center;
+}
+
+.bicon{
+    font-size:27px;
+    margin-bottom:6px;
+}
+
+.bottom span{
+    display:block;
+    font-size:13px;
+}
+
+.qr{
+    width:70px;
+    height:70px;
+    margin:auto;
+    border-radius:50%;
+    background:white;
+    color:#096b43;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    box-shadow:0 2px 8px #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+
+        <div class="top">
+
+            <div class="menu">☰</div>
+
+            <div class="logo">
+                Cell<span style="color:#222;">Fin</span>
+            </div>
+
+            <div class="icons">
+                ♙　♧
+            </div>
+
+        </div>
+
+        <div class="name">
+            MD. RIYAD MIA
+        </div>
+
+        <div class="demo">
+            FDR/ Islami Bank 
+        </div>
+
+        <div class="balance">
+
+            <span id="balanceText">
+                ৳ 25,07,409.00
+            </span>
+
+            <button id="eyeBtn" onclick="toggleBalance()">
+                👁️
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="main">
+
+        <div class="card">
+
+            <div class="grid">
+
+                <div class="item">
+                    <div class="icon">💰</div>
+                    <p>Add<br>Money</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">💳</div>
+                    <p>Fund<br>Transfer</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">📱</div>
+                    <p>Mobile<br>Top Up</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🎟️</div>
+                    <p>Buy<br>Ticket</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🏧</div>
+                    <p>Cash<br>Withdraw</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🧾</div>
+                    <p>Bill<br>Payment</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🌐</div>
+                    <p>Receive<br>Remittance</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">⊞</div>
+                    <p>More<br>Services</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="card second">
+
+            <div class="grid">
+
+                <div class="item">
+                    <div class="icon">🏦</div>
+                    <p>Bank A/C</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">💳</div>
+                    <p>Cards</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">Ⓜ️</div>
+                    <p>MCash</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">👤</div>
+                    <p>Open A/C</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🤲</div>
+                    <p>Donation</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">🔄</div>
+                    <p>Auto Pay</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">💬</div>
+                    <p>Complain</p>
+                </div>
+
+                <div class="item">
+                    <div class="icon">📈</div>
+                    <p>Investment</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="bottom">
+
+        <div>
+            <div class="bicon">▣</div>
+            <span>Statement</span>
+        </div>
+
+        <div>
+            <div class="bicon">♙</div>
+            <span>Offers</span>
+        </div>
+
+        <div class="qr">
+            ▦
+        </div>
+
+        <div>
+            <div class="bicon">📍</div>
+            <span>Location</span>
+        </div>
+
+        <div>
+            <div class="bicon">▰</div>
+            <span>FAQ</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+let balanceVisible = true;
+
+function toggleBalance(){
+
+    const balance =
+        document.getElementById("balanceText");
+
+    const eye =
+        document.getElementById("eyeBtn");
+
+    if(balanceVisible){
+
+        balance.textContent = "৳ ••••••••";
+        eye.textContent = "🙈";
+
+        balanceVisible = false;
+
+    }else{
+
+        balance.textContent = "৳ 25,07,409.00";
+        eye.textContent = "💶";
+
+        balanceVisible = true;
+    }
+}
+
+</script>
+
+</body>
+</html>
